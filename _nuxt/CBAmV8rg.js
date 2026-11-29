@@ -1,0 +1,1 @@
+import{X as a}from"./DgM0TZsc.js";import{u as e}from"./D2VFqe5-.js";const r="https://nao-romasaga.github.io";function i(o,n=r){const t=o==="/index.html"?"/":o.replace(/\.html$/,"");return n+t}function c(){const o=a();e(()=>({link:[{rel:"canonical",href:i(o.path)}]}))}export{c as u};
